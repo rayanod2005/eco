@@ -3,28 +3,164 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Maestro Box</title>
     <link rel="stylesheet" href="./eco.css">
     <script src="https://kit.fontawesome.com/021a603a28.js" crossorigin="anonymous"></script>
+    <style>
+        /* Reset */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: linear-gradient(90deg, white, #f17508);
+            border-bottom: 4px solid #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header img {
+            height: 80px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin: 0;
+            font-weight: bold;
+            color: #333;
+        }
+
+        header ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            margin: 0;
+            padding: 0;
+        }
+
+        header ul li {
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 10px 16px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        header ul li:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+
+        header ul li a {
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .icons {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 20px;
+            color: #333;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            filter: brightness(0.9);
+        }
+
+        .hero-categories {
+            position: absolute;
+            top: 85%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            width: 90%;
+        }
+
+        .hero-box {
+            background: white;
+            padding: 16px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-box h3 {
+            font-size: 16px;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .box-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .hero-item {
+            text-align: center;
+        }
+
+        .hero-item img {
+            width: 60px;
+            height: 60px;
+            border-radius: 10px;
+            margin-bottom: 5px;
+            object-fit: cover;
+        }
+
+        .hero-link a {
+            display: inline-block;
+            margin-top: 10px;
+            color: #f17508;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .hero-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
 
 <body>
     <header>
-        <img src="image/magento-logo-png_seeklogo-273625.png">
-        <h1>Maestro Box</h1>
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <img src="image/magento-logo-png_seeklogo-273625.png" alt="Logo">
+            <h1>Maestro Box</h1>
+        </div>
         <ul>
             <li><a href="#HOME">HOME</a></li>
-            <li><a href="#Categories">CATERGORIES</a></li>
-            <li><a href="#MAN">MAN</a></li>
-            <li><a href="#WOMAN">WOMAN</a></li>
+            <li><a href="#Categories">CATEGORIES</a></li>
+            <li><a href="#MAN">MEN</a></li>
+            <li><a href="#WOMAN">WOMEN</a></li>
             <li><a href="#OFFERS">OFFERS</a></li>
         </ul>
-        <div class="icone">
+        <div class="icons">
             <i class="fa-solid fa-user"></i>
             <i class="fa-solid fa-heart"></i>
             <i class="fa-solid fa-cart-shopping"></i>
         </div>
     </header>
+
     <section class="hero">
         <div class="hero-bg">
             <img src="image/71xHyqBwdcL._SX3000_.jpg" alt="Hero Background">
@@ -108,7 +244,6 @@
             </div>
         </div>
     </section>
-
 
 </body>
 
