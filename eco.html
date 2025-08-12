@@ -6,139 +6,6 @@
     <title>Maestro Box</title>
     <link rel="stylesheet" href="./eco.css">
     <script src="https://kit.fontawesome.com/021a603a28.js" crossorigin="anonymous"></script>
-    <style>
-        /* Reset */
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f2f2f2;
-        }
-
-        /* Header */
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 30px;
-            background: linear-gradient(90deg, white, #f17508);
-            border-bottom: 4px solid #fff;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-
-        header img {
-            height: 80px;
-        }
-
-        header h1 {
-            font-size: 28px;
-            margin: 0;
-            font-weight: bold;
-            color: #333;
-        }
-
-        header ul {
-            list-style: none;
-            display: flex;
-            gap: 15px;
-            margin: 0;
-            padding: 0;
-        }
-
-        header ul li {
-            background-color: rgba(255, 255, 255, 0.15);
-            padding: 10px 16px;
-            border-radius: 12px;
-            transition: 0.3s;
-        }
-
-        header ul li:hover {
-            background-color: rgba(255, 255, 255, 0.3);
-        }
-
-        header ul li a {
-            color: #000;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .icons {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            font-size: 20px;
-            color: #333;
-            cursor: pointer;
-        }
-
-        /* Hero Section */
-        .hero {
-            position: relative;
-        }
-
-        .hero-bg img {
-            width: 100%;
-            height: 500px;
-            object-fit: cover;
-            filter: brightness(0.9);
-        }
-
-        .hero-categories {
-            position: absolute;
-            top: 85%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-            width: 90%;
-        }
-
-        .hero-box {
-            background: white;
-            padding: 16px;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-        }
-
-        .hero-box h3 {
-            font-size: 16px;
-            margin-bottom: 12px;
-            text-align: center;
-        }
-
-        .box-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-        }
-
-        .hero-item {
-            text-align: center;
-        }
-
-        .hero-item img {
-            width: 60px;
-            height: 60px;
-            border-radius: 10px;
-            margin-bottom: 5px;
-            object-fit: cover;
-        }
-
-        .hero-link a {
-            display: inline-block;
-            margin-top: 10px;
-            color: #f17508;
-            font-weight: bold;
-            text-decoration: none;
-        }
-
-        .hero-link a:hover {
-            text-decoration: underline;
-        }
-    </style>
 </head>
 
 <body>
@@ -245,6 +112,101 @@
         </div>
     </section>
 
+    <!-- CATEGORIES SECTION -->
+    <section id="Categories" class="categories-section">
+        <h2>Categories</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <img src="image/CleaningTool_1x._SY116_CB563137408_.jpg" alt="Cleaning Tools">
+                <p>Cleaning Tools</p>
+            </div>
+            <div class="category-card">
+                <img src="image/HomeStorage_1x._SY116_CB563137408_.jpg" alt="Home Storage">
+                <p>Home Storage</p>
+            </div>
+            <div class="category-card">
+                <img src="image/HomeDecor_1x._SY116_CB563137408_.jpg" alt="Home Decor">
+                <p>Home Decor</p>
+            </div>
+            <div class="category-card">
+                <img src="image/Bedding_1x._SY116_CB563137408_.jpg" alt="Bedding">
+                <p>Bedding</p>
+            </div>
+            <div class="category-card">
+                <img src="image/Fuji_QuadCard_Bag_BTS25_1x._SY116_CB789327598_.jpg" alt="Backpacks">
+                <p>Backpacks</p>
+            </div>
+            <div class="category-card">
+                <img src="image/Fuji_QuadCard_Electronics_BTS25_1x._SY116_CB789327598_.jpg" alt="Electronics">
+                <p>Electronics</p>
+            </div>
+            <div class="category-card">
+                <img src="image/LSS23_SPRING_DT_CAT_CARD_2_x1._SY116_CB595261253_.jpg" alt="Dresses">
+                <p>Dresses</p>
+            </div>
+            <div class="category-card">
+                <img src="image/LSS23_SPRING_DT_CAT_CARD_4_x1._SY116_CB595261253_.jpg" alt="Jewelry">
+                <p>Jewelry</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Home Button -->
+    <button id="backToHome" title="Back to Home">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="image/magento-logo-png_seeklogo-273625.png" alt="Logo" />
+                <span>Maestro Box</span>
+            </div>
+            <div class="footer-links">
+                <a href="#HOME">Home</a>
+                <a href="#Categories">Categories</a>
+                <a href="#MAN">Men</a>
+                <a href="#WOMAN">Women</a>
+                <a href="#OFFERS">Offers</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 Maestro Box. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href').substring(1);
+                const target = document.getElementById(targetId);
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Back to Home button logic
+        const backToHome = document.getElementById('backToHome');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 200) {
+                backToHome.style.display = 'block';
+            } else {
+                backToHome.style.display = 'none';
+            }
+        });
+        backToHome.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
 </body>
 
 </html>
